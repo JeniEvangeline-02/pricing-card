@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PriceFlow — Simple, transparent SaaS pricing plans built to scale with individuals, growing teams, and enterprises.">
+  <title>PriceFlow — Simple Pricing. Powerful Possibilities.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Responsive Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="PriceFlow Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1.75"/>
+            <path d="M8 15V9.5C8 8.67157 8.67157 8 9.5 8H13.25C14.7688 8 16 9.23122 16 10.75C16 12.2688 14.7688 13.5 13.25 13.5H8" stroke="#10B981" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="15.5" cy="16" r="1.25" fill="#10B981"/>
+          </svg>
+        </span>
+        <span class="brand-text">PRICEFLOW</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn-primary nav-cta">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-content" data-reveal>
+        <span class="eyebrow-badge">TRANSPARENT PRICING</span>
+        <h1 class="hero-title">Simple Pricing. Powerful Possibilities.</h1>
+        <p class="hero-subtitle">
+          Choose the perfect plan for your needs. Flexible pricing, powerful features, and no hidden charges.
+        </p>
+        <p class="hero-support">Start for free. Upgrade whenever you need.</p>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <h2 class="sr-only" id="pricing-heading">Subscription Plans</h2>
+
+        <!-- Billing Cycle Toggle -->
+        <div class="billing-toggle-wrap" data-reveal>
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button
+              type="button"
+              class="toggle-option is-active"
+              id="monthlyBtn"
+              data-billing="monthly"
+              aria-pressed="true"
+            >
+              Monthly
+            </button>
+            <button
+              type="button"
+              class="toggle-option"
+              id="yearlyBtn"
+              data-billing="yearly"
+              aria-pressed="false"
+            >
+              Yearly
+              <span class="save-badge">Save 20%</span>
+            </button>
+          </div>
+          <p class="billing-hint" id="billingHint">
+            Switch to yearly billing to save 20% on paid plans.
+          </p>
+        </div>
+
+        <!-- Three Pricing Cards -->
+        <div class="pricing-grid">
+          <!-- Plan 1: Starter -->
+          <article class="pricing-card" data-plan="Starter" data-reveal>
+            <div class="card-header">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-description">Perfect for individuals getting started.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <div class="price-row">
+                <span class="currency">₹</span>
+                <span class="price-amount" data-monthly="0" data-yearly="0">0</span>
+                <span class="billing-period">/ month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Free forever, no card required" data-yearly-note="Free forever, no card required">
+                Free forever, no card required
+              </p>
+            </div>
+
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Access to basic features</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>1 User Account</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Basic Support</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Limited Storage</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Community Access</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-outline plan-btn" data-plan-name="Starter">
+              Get Started
+            </button>
+          </article>
+
+          <!-- Plan 2: Professional (Featured) -->
+          <article class="pricing-card pricing-card--featured" data-plan="Professional" data-reveal>
+            <div class="popular-badge">MOST POPULAR</div>
+
+            <div class="card-header">
+              <h3 class="plan-name">Professional</h3>
+              <p class="plan-description">Everything you need to grow faster.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <div class="price-row">
+                <span class="currency">₹</span>
+                <span class="price-amount" data-monthly="499" data-yearly="4,790">499</span>
+                <span class="billing-period">/ month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed ₹4,790 yearly (Save 20%)">
+                Billed monthly
+              </p>
+            </div>
+
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>All Starter Features</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>5 User Accounts</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Priority Support</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>50 GB Storage</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Advanced Analytics</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Premium Features</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-primary plan-btn" data-plan-name="Professional">
+              Choose Professional
+            </button>
+          </article>
+
+          <!-- Plan 3: Enterprise -->
+          <article class="pricing-card pricing-card--enterprise" data-plan="Enterprise" data-reveal>
+            <div class="card-header">
+              <h3 class="plan-name">Enterprise</h3>
+              <p class="plan-description">Advanced solutions for growing businesses.</p>
+            </div>
+
+            <div class="plan-price-block">
+              <div class="price-row">
+                <span class="currency">₹</span>
+                <span class="price-amount" data-monthly="999" data-yearly="9,590">999</span>
+                <span class="billing-period">/ month</span>
+              </div>
+              <p class="billing-note" data-monthly-note="Billed monthly" data-yearly-note="Billed ₹9,590 yearly (Save 20%)">
+                Billed monthly
+              </p>
+            </div>
+
+            <ul class="feature-list">
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>All Professional Features</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Unlimited User Accounts</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>24/7 Premium Support</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>500 GB Storage</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Advanced Security</span>
+              </li>
+              <li class="feature-item">
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Dedicated Account Manager</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn btn-outline plan-btn" data-plan-name="Enterprise">
+              Contact Sales
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Features Section -->
+    <section class="features-section section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <h2 class="section-title" id="features-heading">Everything You Need to Succeed</h2>
+          <p class="section-subtitle">
+            Built with security, flexibility, and reliability at the core of every subscription.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Secure Payments</h3>
+            <p class="feature-desc">Your transactions are protected with secure payment practices.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.29 7 12 12 20.71 7"/>
+                <line x1="12" y1="22" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Flexible Plans</h3>
+            <p class="feature-desc">Upgrade or change your plan whenever your needs evolve.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Dedicated Support</h3>
+            <p class="feature-desc">Get assistance whenever you need help.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header" data-reveal>
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Everything you need to know about PriceFlow billing, upgrades, and support.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-1" id="faq-btn-1">
+              <span>Can I change my plan later?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrap" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-answer">
+                <p>
+                  Yes, you can upgrade or downgrade your subscription at any time from your account settings. Upgrades take effect immediately with prorated billing, while downgrades apply at the start of your next billing cycle.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-btn-2">
+              <span>Is there a free plan available?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrap" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-answer">
+                <p>
+                  Yes! Our Starter plan is completely free at ₹0 per month with no credit card required. It includes essential features, 1 user account, and community access so you can explore PriceFlow at your own pace.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-btn-3">
+              <span>What payment methods are supported?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrap" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-answer">
+                <p>
+                  We support major credit and debit cards, UPI, NetBanking, and corporate invoicing for Enterprise accounts. All payments are processed over encrypted, industry-standard channels.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-btn-4">
+              <span>Can I cancel my subscription anytime?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <div class="faq-answer-wrap" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-answer">
+                <p>
+                  Absolutely. There are no long-term lock-ins or cancellation fees. You can cancel your subscription anytime, and you will retain access to your paid features until the end of your current billing period.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section class="cta-section section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-box" data-reveal>
+          <h2 class="cta-title" id="cta-heading">Ready to Get Started?</h2>
+          <p class="cta-description">
+            Choose a plan that fits your goals and start your journey today.
+          </p>
+          <a href="#pricing" class="btn btn-primary cta-btn">Explore Plans</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand" aria-label="PriceFlow Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1.75"/>
+                <path d="M8 15V9.5C8 8.67157 8.67157 8 9.5 8H13.25C14.7688 8 16 9.23122 16 10.75C16 12.2688 14.7688 13.5 13.25 13.5H8" stroke="#10B981" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="15.5" cy="16" r="1.25" fill="#10B981"/>
+              </svg>
+            </span>
+            <span class="brand-text">PRICEFLOW</span>
+          </a>
+          <p class="footer-desc">
+            Transparent SaaS pricing infrastructure designed for modern teams, creators, and scaling enterprises.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h3 class="footer-heading">Contact Us</h3>
+          <p class="footer-contact-text">Have questions about custom plans or enterprise onboarding?</p>
+          <button type="button" class="footer-contact-btn" id="footerContactBtn">
+            support@priceflow.io
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 PriceFlow. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" aria-live="polite" aria-atomic="true">
+    <div class="toast" id="planToast" role="status">
+      <span class="toast-icon" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </span>
+      <span class="toast-message" id="toastMessage"></span>
+      <button type="button" class="toast-close" id="toastClose" aria-label="Dismiss notification">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
